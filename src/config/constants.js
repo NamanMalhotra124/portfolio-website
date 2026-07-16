@@ -13,8 +13,8 @@ export const PERSONAL_INFO = {
     name: 'Naman Malhotra',
     title: 'Full-Stack Developer & Generative AI Enthusiast',
     tagline: 'Building Scalable Solutions with Modern Technologies',
-    professionDetails: `Full-Stack Developer specializing in Web & Mobile Development, with expertise in Core Java, Spring Boot, Flutter, and React. Certified Generative AI Leader passionate about leveraging cutting-edge AI technologies to build innovative solutions. Experienced in developing end-to-end applications, from robust backend systems to stunning user interfaces.`,
-    imagePath: '/assets/images/namanimagepassport.jpg',
+    professionDetails: `Full-Stack Developer specializing in Web Development, with expertise in Core Java, Spring Boot, Flutter, and React. Certified Generative AI Leader passionate about leveraging cutting-edge AI technologies to build innovative solutions. Experienced in developing end-to-end applications, from robust backend systems to stunning user interfaces.`,
+    imagePath: '/assets/images/namanimagepassport.png',
     // Google Drive link for CV - opens in new tab for viewing/downloading
     resumeUrl: 'https://drive.google.com/file/d/1HbY7VxRYM69xoh4hxY-ARCx5wnfBVzG9/view',
     location: 'India',

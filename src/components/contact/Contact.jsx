@@ -9,9 +9,9 @@ const Contact = () => {
   const socialLinks = [
     { icon: FaGithub, url: SOCIAL_LINKS.github, label: 'Github', color: '#c2a4ff' },
     { icon: FaLinkedin, url: SOCIAL_LINKS.linkedin, label: 'Linkedin', color: '#00D4FF' },
-    { icon: FaTwitter, url: SOCIAL_LINKS.twitter, label: 'Twitter', color: '#8B5CF6' },
+    
     { icon: FaInstagram, url: SOCIAL_LINKS.instagram, label: 'Instagram', color: '#EC4899' },
-    { icon: FaFacebook, url: SOCIAL_LINKS.facebook, label: 'Facebook', color: '#10B981' },
+    
   ];
 
   return (
