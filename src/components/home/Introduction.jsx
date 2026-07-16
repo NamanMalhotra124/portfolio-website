@@ -58,8 +58,7 @@ const Introduction = () => {
                 2000,
                 'AI Enthusiast',
                 2000,
-                'Mobile Developer',
-                2000,
+              
                 'Problem Solver',
                 2000,
               ]}
